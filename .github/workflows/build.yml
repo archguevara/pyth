@@ -25,7 +25,7 @@ jobs:
 
       - name: Build EXE
         run: |
-          pyinstaller --onefile --noconsole --name RobloxIcebergHelper roblox_iceberg_exe_builder/roblox_iceberg_flap_helper.py
+          pyinstaller --onefile --console --name RobloxIcebergHelper roblox_iceberg_exe_builder/roblox_iceberg_flap_helper.py
 
       - name: Upload EXE
         uses: actions/upload-artifact@v4
